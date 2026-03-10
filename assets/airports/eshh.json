@@ -1,0 +1,3082 @@
+{
+  "radio": {
+    "twr": "Horn Tower",
+    "twr_frequency": "124.300",
+    "app": "Horn Approach",
+    "app_frequency": "126.750",
+    "dep": "Horn Approach",
+    "dep_frequency": "126.750"
+  },
+  "icao": "ESHH",
+  "iata": "HRN",
+  "magnetic_north": 0,
+  "ctr_radius": 80,
+  "ctr_ceiling": 20500,
+  "initial_alt": 6000,
+  "position": [
+    "N57.9131",
+    "E15.9347",
+    "500ft"
+  ],
+  "rangeRings": {
+    "enabled": true,
+    "center": [
+      "N57.9131",
+      "E15.9347"
+    ],
+    "radius_nm": 5
+  },
+  "has_terrain": false,
+  "wind": {
+    "angle": 260,
+    "speed": 12
+  },
+  "arrivalRunway": "27",
+  "departureRunway": "27",
+  "airspace": [
+    {
+      "floor": 0,
+      "ceiling": 20500,
+      "airspace_class": "C",
+      "poly": [
+        [
+          "N58.6364",
+          "E15.9817"
+        ],
+        [
+          "N58.4689",
+          "E16.4414"
+        ],
+        [
+          "N58.0269",
+          "E16.7172"
+        ],
+        [
+          "N57.9606",
+          "E17.4908"
+        ],
+        [
+          "N57.2286",
+          "E16.7539"
+        ],
+        [
+          "N57.2406",
+          "E15.4906"
+        ],
+        [
+          "N57.3958",
+          "E14.4739"
+        ],
+        [
+          "N57.5719",
+          "E14.1567"
+        ],
+        [
+          "N57.8978",
+          "E14.4286"
+        ],
+        [
+          "N57.9053",
+          "E14.9956"
+        ],
+        [
+          "N58.4889",
+          "E15.3861"
+        ]
+      ]
+    }
+  ],
+  "fixes": {
+    "MARCO": [
+      "N58.6111",
+      "E15.8803"
+    ],
+    "CRONA": [
+      "N58.5611",
+      "E15.6764"
+    ],
+    "HOFFA": [
+      "N58.5792",
+      "E16.1392"
+    ],
+    "HARBO": [
+      "N58.5272",
+      "E16.2819"
+    ],
+    "STA": [
+      "N58.5053",
+      "E15.4519"
+    ],
+    "STEGE": [
+      "N58.4686",
+      "E16.4417"
+    ],
+    "ROX": [
+      "N58.4792",
+      "E15.9383"
+    ],
+    "MAL": [
+      "N58.1069",
+      "E15.4878"
+    ],
+    "IDN": [
+      "N58.2736",
+      "E16.2214"
+    ],
+    "DEENA": [
+      "N58.0231",
+      "E16.2047"
+    ],
+    "BELOX": [
+      "N57.9731",
+      "E16.3047"
+    ],
+    "TOMPA": [
+      "N58.1044",
+      "E15.8984"
+    ],
+    "LANDI": [
+      "N57.8731",
+      "E15.8047"
+    ],
+    "ASK": [
+      "N57.8089",
+      "E14.9717"
+    ],
+    "SEMPO": [
+      "N57.7731",
+      "E15.8547"
+    ],
+    "ESTER": [
+      "N57.8231",
+      "E17.3503"
+    ],
+    "HAKAR": [
+      "N57.8303",
+      "E14.3717"
+    ],
+    "ANDIE": [
+      "N57.7804",
+      "E15.8812"
+    ],
+    "POLKA": [
+      "N57.8763",
+      "E16.2385"
+    ],
+    "GALLO": [
+      "N58.0245",
+      "E16.2397"
+    ],
+    "BELLO": [
+      "N57.6936",
+      "E15.3628"
+    ],
+    "VET": [
+      "N57.5872",
+      "E14.6436"
+    ],
+    "PADDI": [
+      "N57.3100",
+      "E15.0439"
+    ],
+    "SKI": [
+      "N57.2506",
+      "E15.4256"
+    ],
+    "PELLE": [
+      "N57.2378",
+      "E15.9433"
+    ],
+    "KNUTA": [
+      "N57.0315",
+      "E15.8656"
+    ],
+    "HH10": [
+      "N57.9725",
+      "E15.8188"
+    ],
+    "HH11": [
+      "N57.8231",
+      "E16.0147"
+    ],
+    "HH12": [
+      "N57.7931",
+      "E16.0547"
+    ],
+    "HH13": [
+      "N57.9731",
+      "E15.8747"
+    ],
+    "HH20": [
+      "N57.9131",
+      "E15.8547"
+    ],
+    "HH21": [
+      "N57.9297",
+      "E15.6477"
+    ],
+    "HH22": [
+      "N57.7931",
+      "E15.8047"
+    ],
+    "HH23": [
+      "N57.7931",
+      "E15.9047"
+    ],
+    "HH24": [
+      "N57.8131",
+      "E15.9747"
+    ],
+    "HH25": [
+      "N57.9731",
+      "E15.8347"
+    ],
+    "HH26": [
+      "N58.0944",
+      "E15.9915"
+    ],
+    "HH729": [
+      "N58.0794",
+      "E15.8032"
+    ],
+    "HH725": [
+      "N57.9131",
+      "E15.7847"
+    ],
+    "HH721": [
+      "N57.8731",
+      "E15.7547"
+    ],
+    "HH719": [
+      "N57.8131",
+      "E15.7847"
+    ],
+    "HH30": [
+      "N57.9731",
+      "E15.8547"
+    ],
+    "HH728": [
+      "N57.8306",
+      "E15.7626"
+    ],
+    "HH724": [
+      "N57.8231",
+      "E15.8447"
+    ],
+    "HH720": [
+      "N57.7931",
+      "E15.8147"
+    ],
+    "HH627": [
+      "N58.0873",
+      "E15.9562"
+    ],
+    "HH625": [
+      "N57.9131",
+      "E16.0847"
+    ],
+    "HH620": [
+      "N58.0084",
+      "E16.0953"
+    ],
+    "HH626": [
+      "N57.8631",
+      "E16.0247"
+    ],
+    "HH624": [
+      "N57.8385",
+      "E16.0490"
+    ],
+    "HH621": [
+      "N57.8031",
+      "E16.0747"
+    ],
+    "_09": [
+      "N57.9131",
+      "E15.8947"
+    ],
+    "_27": [
+      "N57.9131",
+      "E15.9747"
+    ],
+    "TOR": [
+      "N57.8764",
+      "E16.6408"
+    ],
+    "DISLA": [
+      "N57.4211",
+      "E14.4297"
+    ],
+    "REMOX": [
+      "N57.4478",
+      "E14.3775"
+    ],
+    "PETAK": [
+      "N57.6058",
+      "E14.1850"
+    ],
+    "HRN": [
+      "N57.9131",
+      "E15.9347"
+    ],
+    "OW": [
+      "N57.8723",
+      "E15.7972"
+    ],
+    "OE": [
+      "N57.8723",
+      "E16.1306"
+    ],
+    "VRM": [
+      "N57.4694",
+      "E16.4489"
+    ],
+    "BLACKA": [
+      "N57.8900",
+      "E16.1600"
+    ],
+    "DALHEM": [
+      "N57.9300",
+      "E15.8000"
+    ],
+    "ENEBY": [
+      "N57.9700",
+      "E15.7100"
+    ],
+    "MARSTA": [
+      "N57.8800",
+      "E15.8800"
+    ]
+  },
+  "runways": [
+    {
+      "name": [
+        "09",
+        "27"
+      ],
+      "end": [
+        [
+          "N57.9131",
+          "E15.9110",
+          "500ft"
+        ],
+        [
+          "N57.9131",
+          "E15.9584",
+          "500ft"
+        ]
+      ],
+      "ils": [
+        true,
+        true
+      ],
+      "glideslope": [
+        3,
+        3
+      ]
+    }
+  ],
+  "sids": {
+    "ESTER1B": {
+      "icao": "ESTER",
+      "name": "Ester",
+      "rwy": {
+        "ESHH09": [
+          "HH10"
+        ]
+      },
+      "exitPoints": {
+        "ESTER": [
+          "ESTER"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "ESTER"
+        ]
+      ],
+      "body": []
+    },
+    "ESTER1C": {
+      "icao": "ESTER",
+      "name": "Ester",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH25"
+        ]
+      },
+      "exitPoints": {
+        "ESTER": [
+          "ESTER"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "HH25",
+          "ESTER"
+        ]
+      ],
+      "body": []
+    },
+    "HAKAR1B": {
+      "icao": "HAKAR",
+      "name": "Hakar",
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH12"
+        ]
+      },
+      "exitPoints": {
+        "HAKAR": [
+          "HAKAR"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "HH12",
+          "HAKAR"
+        ]
+      ],
+      "body": []
+    },
+    "HAKAR1C": {
+      "icao": "HAKAR",
+      "name": "Hakar",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "ASK"
+        ]
+      },
+      "exitPoints": {
+        "HAKAR": [
+          "HAKAR"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "ASK",
+          "HAKAR"
+        ]
+      ],
+      "body": []
+    },
+    "HARBO1B": {
+      "icao": "HARBO",
+      "name": "Harbo",
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH13",
+          "IDN"
+        ]
+      },
+      "exitPoints": {
+        "HARBO": [
+          [
+            "HARBO",
+            "A150+"
+          ]
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "HH13",
+          "IDN",
+          "HARBO"
+        ]
+      ],
+      "body": []
+    },
+    "HARBO1C": {
+      "icao": "HARBO",
+      "name": "Harbo",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH26",
+          "IDN"
+        ]
+      },
+      "exitPoints": {
+        "HARBO": [
+          [
+            "HARBO",
+            "A150+"
+          ]
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "HH26",
+          "IDN",
+          "HARBO"
+        ]
+      ],
+      "body": []
+    },
+    "PADDI1B": {
+      "icao": "PADDI",
+      "name": "Paddi",
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH11"
+        ]
+      },
+      "exitPoints": {
+        "PADDI": [
+          "PADDI"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "HH11",
+          "PADDI"
+        ]
+      ],
+      "body": []
+    },
+    "PADDI2C": {
+      "icao": "PADDI",
+      "name": "Paddi",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH23",
+          "HH24"
+        ]
+      },
+      "exitPoints": {
+        "PADDI": [
+          "PADDI"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "HH23",
+          "HH24",
+          "PADDI"
+        ]
+      ],
+      "body": []
+    },
+    "SKI3B": {
+      "icao": "SKI",
+      "name": "Ski",
+      "rwy": {
+        "ESHH09": [
+          "HH10"
+        ]
+      },
+      "exitPoints": {
+        "SKI": [
+          "SKI"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "SKI"
+        ]
+      ],
+      "body": []
+    },
+    "SKI2C": {
+      "icao": "SKI",
+      "name": "Ski",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH21",
+          "HH22"
+        ]
+      },
+      "exitPoints": {
+        "SKI": [
+          "SKI"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "HH21",
+          "HH22",
+          "SKI"
+        ]
+      ],
+      "body": []
+    },
+    "STA1B": {
+      "icao": "STA",
+      "name": "Sta",
+      "rwy": {
+        "ESHH09": [
+          "HH10"
+        ]
+      },
+      "exitPoints": {
+        "STA": [
+          "STA"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "STA"
+        ]
+      ],
+      "body": []
+    },
+    "STA4C": {
+      "icao": "STA",
+      "name": "Sta",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "MAL"
+        ]
+      },
+      "exitPoints": {
+        "STA": [
+          "STA"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "MAL",
+          "STA"
+        ]
+      ],
+      "body": []
+    },
+    "STEGE1B": {
+      "icao": "STEGE",
+      "name": "Stege",
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH13",
+          "IDN"
+        ]
+      },
+      "exitPoints": {
+        "STEGE": [
+          "STEGE"
+        ]
+      },
+      "draw": [
+        [
+          "HH10",
+          "HH13",
+          "IDN",
+          "STEGE"
+        ]
+      ],
+      "body": []
+    },
+    "STEGE1C": {
+      "icao": "STEGE",
+      "name": "Stege",
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH26"
+        ]
+      },
+      "exitPoints": {
+        "STEGE": [
+          "STEGE"
+        ]
+      },
+      "draw": [
+        [
+          "HH20",
+          "HH26",
+          "STEGE"
+        ]
+      ],
+      "body": []
+    },
+    "MARCO1B": {
+      "icao": "MARCO",
+      "name": "Marco",
+      "body": [],
+      "draw": [
+        [
+          "HH10",
+          "HH26",
+          "MARCO"
+        ]
+      ],
+      "exitPoints": {
+        "MARCO": [
+          "MARCO"
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH26"
+        ]
+      }
+    },
+    "MARCO1C": {
+      "icao": "MARCO",
+      "name": "Marco",
+      "body": [],
+      "draw": [
+        [
+          "HH20",
+          "HH26",
+          "MARCO"
+        ]
+      ],
+      "exitPoints": {
+        "MARCO": [
+          "MARCO"
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH26"
+        ]
+      }
+    },
+    "CRONA1B": {
+      "icao": "CRONA",
+      "name": "Crona",
+      "body": [],
+      "draw": [
+        [
+          "HH10",
+          "MAL",
+          "CRONA"
+        ]
+      ],
+      "exitPoints": {
+        "CRONA": [
+          "CRONA"
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "MAL"
+        ]
+      }
+    },
+    "CRONA1C": {
+      "icao": "CRONA",
+      "name": "Crona",
+      "body": [],
+      "draw": [
+        [
+          "HH20",
+          "HH21",
+          "MAL",
+          "CRONA"
+        ]
+      ],
+      "exitPoints": {
+        "CRONA": [
+          "CRONA"
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH21",
+          "MAL"
+        ]
+      }
+    },
+    "HOFFA1B": {
+      "icao": "HOFFA",
+      "name": "Hoffa",
+      "body": [],
+      "draw": [
+        [
+          "HH10",
+          "HH13",
+          "IDN",
+          "HOFFA"
+        ]
+      ],
+      "exitPoints": {
+        "HOFFA": [
+          "HOFFA"
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "HH10",
+          "HH13",
+          "IDN"
+        ]
+      }
+    },
+    "HOFFA1C": {
+      "icao": "HOFFA",
+      "name": "Hoffa",
+      "body": [],
+      "draw": [
+        [
+          "HH20",
+          "HH26",
+          "IDN",
+          "HOFFA"
+        ]
+      ],
+      "exitPoints": {
+        "HOFFA": [
+          "HOFFA"
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "HH20",
+          "HH26",
+          "IDN"
+        ]
+      }
+    }
+  },
+  "stars": {
+    "KNUTA1E": {
+      "icao": "KNUTA",
+      "name": "Knuta",
+      "entryPoints": {
+        "KNUTA": [
+          [
+            "PELLE",
+            "A160-"
+          ],
+          "ANDIE"
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "HH728",
+          "HH724",
+          "HH720",
+          "SEMPO"
+        ]
+      },
+      "draw": [
+        [
+          "KNUTA",
+          "PELLE",
+          "ANDIE",
+          "HH728",
+          "HH724",
+          "HH720",
+          "SEMPO"
+        ]
+      ],
+      "body": []
+    },
+    "KNUTA1F": {
+      "icao": "KNUTA",
+      "name": "Knuta",
+      "entryPoints": {
+        "KNUTA": [
+          [
+            "PELLE",
+            "A160-"
+          ],
+          "ANDIE"
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "HH626",
+          "HH624",
+          "HH621",
+          "POLKA"
+        ]
+      },
+      "draw": [
+        [
+          "KNUTA",
+          "PELLE",
+          "ANDIE",
+          "HH626",
+          "HH624",
+          "HH621",
+          "POLKA"
+        ]
+      ],
+      "body": []
+    },
+    "ROX1E": {
+      "icao": "ROX",
+      "name": "Rox",
+      "entryPoints": {
+        "ROX": []
+      },
+      "rwy": {
+        "ESHH09": [
+          [
+            "TOMPA",
+            "A140-"
+          ],
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      },
+      "draw": [
+        [
+          "ROX",
+          "TOMPA",
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      ],
+      "body": []
+    },
+    "ROX1F": {
+      "icao": "ROX",
+      "name": "Rox",
+      "entryPoints": {
+        "ROX": []
+      },
+      "rwy": {
+        "ESHH27": [
+          [
+            "TOMPA",
+            "A140-"
+          ],
+          "HH627",
+          "HH625",
+          "HH620",
+          "GALLO"
+        ]
+      },
+      "draw": [
+        [
+          "ROX",
+          "TOMPA",
+          "HH627",
+          "HH625",
+          "HH620",
+          "GALLO"
+        ]
+      ],
+      "body": []
+    },
+    "VET1E": {
+      "icao": "VET",
+      "name": "Vet",
+      "entryPoints": {
+        "VET": [
+          [
+            "VET",
+            "A120-"
+          ]
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "BELLO",
+          "HH719",
+          "SEMPO"
+        ]
+      },
+      "draw": [
+        [
+          "VET",
+          "BELLO",
+          "HH719",
+          "SEMPO"
+        ]
+      ],
+      "body": []
+    },
+    "VET2F": {
+      "icao": "VET",
+      "name": "Vet",
+      "entryPoints": {
+        "VET": [
+          [
+            "VET",
+            "A200-"
+          ]
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "ANDIE",
+          "HH626",
+          "HH624",
+          "HH621",
+          "POLKA"
+        ]
+      },
+      "draw": [
+        [
+          "VET",
+          "ANDIE",
+          "HH626",
+          "HH624",
+          "HH621",
+          "POLKA"
+        ]
+      ],
+      "body": []
+    },
+    "ESTER1E": {
+      "icao": "ESTER",
+      "name": "Ester",
+      "entryPoints": {
+        "ESTER": []
+      },
+      "rwy": {
+        "ESHH09": [
+          "HH30",
+          "TOMPA",
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      },
+      "draw": [
+        [
+          "ESTER",
+          "HH30",
+          "TOMPA",
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      ],
+      "body": []
+    },
+    "ESTER4F": {
+      "icao": "ESTER",
+      "name": "Ester",
+      "entryPoints": {
+        "ESTER": []
+      },
+      "rwy": {
+        "ESHH27": [
+          "BELOX",
+          "DEENA",
+          "TOMPA",
+          "HH627",
+          "HH625",
+          "HH620",
+          "GALLO"
+        ]
+      },
+      "draw": [
+        [
+          "ESTER",
+          "BELOX",
+          "DEENA",
+          "TOMPA",
+          "HH627",
+          "HH625",
+          "HH620",
+          "GALLO"
+        ]
+      ],
+      "body": []
+    },
+    "HARBO1E": {
+      "icao": "HARBO",
+      "name": "Harbo",
+      "body": [],
+      "draw": [
+        [
+          "HARBO",
+          "IDN",
+          "DEENA",
+          "TOMPA",
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      ],
+      "entryPoints": {
+        "HARBO": [
+          [
+            "HARBO",
+            "A160-"
+          ]
+        ]
+      },
+      "rwy": {
+        "ESHH09": [
+          "IDN",
+          "DEENA",
+          [
+            "TOMPA",
+            "A100-"
+          ],
+          "HH729",
+          "HH725",
+          "HH721",
+          "LANDI"
+        ]
+      }
+    },
+    "HARBO1F": {
+      "icao": "HARBO",
+      "name": "Harbo",
+      "body": [],
+      "draw": [
+        [
+          "HARBO",
+          "IDN",
+          "DEENA",
+          "GALLO"
+        ]
+      ],
+      "entryPoints": {
+        "HARBO": [
+          [
+            "HARBO",
+            "A160-"
+          ]
+        ]
+      },
+      "rwy": {
+        "ESHH27": [
+          "IDN",
+          "DEENA",
+          "GALLO"
+        ]
+      }
+    }
+  },
+  "spawnPatterns": [
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.ESTER1C.ESTER",
+      "speed": null,
+      "method": "random",
+      "rate": 2,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.HAKAR1C.HAKAR",
+      "speed": null,
+      "method": "random",
+      "rate": 1.8,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.HARBO1C.HARBO",
+      "speed": null,
+      "method": "random",
+      "rate": 1.5,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.PADDI2C.PADDI",
+      "speed": null,
+      "method": "random",
+      "rate": 1.8,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.SKI2C.SKI",
+      "speed": null,
+      "method": "random",
+      "rate": 1.6,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.STA4C.STA",
+      "speed": null,
+      "method": "random",
+      "rate": 1.4,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.STEGE1C.STEGE",
+      "speed": null,
+      "method": "random",
+      "rate": 1.4,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.ESTER1B.ESTER",
+      "speed": null,
+      "method": "random",
+      "rate": 1.0,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.HAKAR1B.HAKAR",
+      "speed": null,
+      "method": "random",
+      "rate": 0.9,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.HARBO1B.HARBO",
+      "speed": null,
+      "method": "random",
+      "rate": 0.75,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.PADDI1B.PADDI",
+      "speed": null,
+      "method": "random",
+      "rate": 0.9,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.SKI3B.SKI",
+      "speed": null,
+      "method": "random",
+      "rate": 0.8,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.STA1B.STA",
+      "speed": null,
+      "method": "random",
+      "rate": 0.7,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.STEGE1B.STEGE",
+      "speed": null,
+      "method": "random",
+      "rate": 0.7,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "ESTER.ESTER4F.ESHH27",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 4,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "KNUTA.KNUTA1F.ESHH27",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 3.8,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "ROX.ROX1F.ESHH27",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 3,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "VET.VET2F.ESHH27",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 2.8,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "ESTER.ESTER1E.ESHH09",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 2.0,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "KNUTA.KNUTA1E.ESHH09",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 1.9,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "ROX.ROX1E.ESHH09",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 1.5,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "VET.VET1E.ESHH09",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 1.4,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.MARCO1C.MARCO",
+      "speed": null,
+      "method": "random",
+      "rate": 1.2,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.MARCO1B.MARCO",
+      "speed": null,
+      "method": "random",
+      "rate": 0.6,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.CRONA1C.CRONA",
+      "speed": null,
+      "method": "random",
+      "rate": 1.2,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.CRONA1B.CRONA",
+      "speed": null,
+      "method": "random",
+      "rate": 0.6,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH27.HOFFA1C.HOFFA",
+      "speed": null,
+      "method": "random",
+      "rate": 1.2,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "ESHH",
+      "destination": "",
+      "category": "departure",
+      "route": "ESHH09.HOFFA1B.HOFFA",
+      "speed": null,
+      "method": "random",
+      "rate": 0.6,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "HARBO.HARBO1F.ESHH27",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 2.5,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    },
+    {
+      "origin": "",
+      "destination": "ESHH",
+      "category": "arrival",
+      "route": "HARBO.HARBO1E.ESHH09",
+      "altitude": [
+        12000,
+        22000
+      ],
+      "speed": 300,
+      "method": "random",
+      "rate": 1.2,
+      "airlines": [
+        [
+          "sas",
+          6
+        ],
+        [
+          "ryr",
+          4
+        ],
+        [
+          "wzz",
+          4
+        ],
+        [
+          "klm",
+          2
+        ],
+        [
+          "dlh",
+          2
+        ]
+      ]
+    }
+  ],
+  "rr_radius_nm": 5,
+  "rr_center": [
+    "N57.9131",
+    "E15.9347"
+  ],
+  "restricted": [
+    {
+      "name": "R91",
+      "height": "18000ft",
+      "coordinates": [
+        [
+          "N57.6200",
+          "E15.8900"
+        ],
+        [
+          "N57.6500",
+          "E16.0300"
+        ],
+        [
+          "N57.5300",
+          "E16.1100"
+        ]
+      ]
+    },
+    {
+      "name": "D101",
+      "height": "12000ft",
+      "coordinates": [
+        [
+          "N57.6300",
+          "E16.2800"
+        ],
+        [
+          "N57.6300",
+          "E16.4600"
+        ],
+        [
+          "N57.4900",
+          "E16.4900"
+        ],
+        [
+          "N57.3900",
+          "E16.3700"
+        ],
+        [
+          "N57.4300",
+          "E16.2400"
+        ],
+        [
+          "N57.5600",
+          "E16.2200"
+        ]
+      ]
+    }
+  ],
+  "airways": {},
+  "defaultMaps": [
+    "Runways",
+    "TMA",
+    "Restricted Areas"
+  ],
+  "maps": [
+    {
+      "name": "Runways",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.9110",
+          "N57.9131",
+          "E15.9584"
+        ]
+      ]
+    },
+    {
+      "name": "TMA",
+      "lines": [
+        [
+          "N58.6364",
+          "E15.9817",
+          "N58.4689",
+          "E16.4414"
+        ],
+        [
+          "N58.4689",
+          "E16.4414",
+          "N58.0269",
+          "E16.7172"
+        ],
+        [
+          "N58.0269",
+          "E16.7172",
+          "N57.9606",
+          "E17.4908"
+        ],
+        [
+          "N57.9606",
+          "E17.4908",
+          "N57.2286",
+          "E16.7539"
+        ],
+        [
+          "N57.2286",
+          "E16.7539",
+          "N57.2406",
+          "E15.4906"
+        ],
+        [
+          "N57.2406",
+          "E15.4906",
+          "N57.3958",
+          "E14.4739"
+        ],
+        [
+          "N57.3958",
+          "E14.4739",
+          "N57.5719",
+          "E14.1567"
+        ],
+        [
+          "N57.5719",
+          "E14.1567",
+          "N57.8978",
+          "E14.4286"
+        ],
+        [
+          "N57.8978",
+          "E14.4286",
+          "N57.9053",
+          "E14.9956"
+        ],
+        [
+          "N57.9053",
+          "E14.9956",
+          "N58.4889",
+          "E15.3861"
+        ],
+        [
+          "N58.4889",
+          "E15.3861",
+          "N58.6364",
+          "E15.9817"
+        ]
+      ]
+    },
+    {
+      "name": "ESTER1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.8231",
+          "E17.3503"
+        ]
+      ]
+    },
+    {
+      "name": "ESTER1C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N57.9731",
+          "E15.8347"
+        ],
+        [
+          "N57.9731",
+          "E15.8347",
+          "N57.8231",
+          "E17.3503"
+        ]
+      ]
+    },
+    {
+      "name": "HAKAR1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.7931",
+          "E16.0547"
+        ],
+        [
+          "N57.7931",
+          "E16.0547",
+          "N57.8303",
+          "E14.3717"
+        ]
+      ]
+    },
+    {
+      "name": "HAKAR1C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N57.8089",
+          "E14.9717"
+        ],
+        [
+          "N57.8089",
+          "E14.9717",
+          "N57.8303",
+          "E14.3717"
+        ]
+      ]
+    },
+    {
+      "name": "HARBO1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.9731",
+          "E15.8747"
+        ],
+        [
+          "N57.9731",
+          "E15.8747",
+          "N58.2736",
+          "E16.2214"
+        ],
+        [
+          "N58.2736",
+          "E16.2214",
+          "N58.5272",
+          "E16.2819"
+        ]
+      ]
+    },
+    {
+      "name": "HARBO1C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N58.0944",
+          "E15.9915"
+        ],
+        [
+          "N58.0944",
+          "E15.9915",
+          "N58.2736",
+          "E16.2214"
+        ],
+        [
+          "N58.2736",
+          "E16.2214",
+          "N58.5272",
+          "E16.2819"
+        ]
+      ]
+    },
+    {
+      "name": "PADDI1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.8231",
+          "E16.0147"
+        ],
+        [
+          "N57.8231",
+          "E16.0147",
+          "N57.3100",
+          "E15.0439"
+        ]
+      ]
+    },
+    {
+      "name": "PADDI2C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N57.7931",
+          "E15.9047"
+        ],
+        [
+          "N57.7931",
+          "E15.9047",
+          "N57.8131",
+          "E15.9747"
+        ],
+        [
+          "N57.8131",
+          "E15.9747",
+          "N57.3100",
+          "E15.0439"
+        ]
+      ]
+    },
+    {
+      "name": "SKI3B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.2506",
+          "E15.4256"
+        ]
+      ]
+    },
+    {
+      "name": "SKI2C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N57.9297",
+          "E15.6477"
+        ],
+        [
+          "N57.9297",
+          "E15.6477",
+          "N57.7931",
+          "E15.8047"
+        ],
+        [
+          "N57.7931",
+          "E15.8047",
+          "N57.2506",
+          "E15.4256"
+        ]
+      ]
+    },
+    {
+      "name": "STA1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N58.5053",
+          "E15.4519"
+        ]
+      ]
+    },
+    {
+      "name": "STA4C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N58.1069",
+          "E15.4878"
+        ],
+        [
+          "N58.1069",
+          "E15.4878",
+          "N58.5053",
+          "E15.4519"
+        ]
+      ]
+    },
+    {
+      "name": "STEGE1B",
+      "lines": [
+        [
+          "N57.9725",
+          "E15.8188",
+          "N57.9731",
+          "E15.8747"
+        ],
+        [
+          "N57.9731",
+          "E15.8747",
+          "N58.2736",
+          "E16.2214"
+        ],
+        [
+          "N58.2736",
+          "E16.2214",
+          "N58.4686",
+          "E16.4417"
+        ]
+      ]
+    },
+    {
+      "name": "STEGE1C",
+      "lines": [
+        [
+          "N57.9131",
+          "E15.8547",
+          "N58.0944",
+          "E15.9915"
+        ],
+        [
+          "N58.0944",
+          "E15.9915",
+          "N58.4686",
+          "E16.4417"
+        ]
+      ]
+    },
+    {
+      "name": "KNUTA1E",
+      "lines": [
+        [
+          "N57.0315",
+          "E15.8656",
+          "N57.2378",
+          "E15.9433"
+        ],
+        [
+          "N57.2378",
+          "E15.9433",
+          "N57.7804",
+          "E15.8812"
+        ],
+        [
+          "N57.7804",
+          "E15.8812",
+          "N57.8306",
+          "E15.7626"
+        ],
+        [
+          "N57.8306",
+          "E15.7626",
+          "N57.8231",
+          "E15.8447"
+        ],
+        [
+          "N57.8231",
+          "E15.8447",
+          "N57.7931",
+          "E15.8147"
+        ],
+        [
+          "N57.7931",
+          "E15.8147",
+          "N57.7731",
+          "E15.8547"
+        ]
+      ]
+    },
+    {
+      "name": "KNUTA1F",
+      "lines": [
+        [
+          "N57.0315",
+          "E15.8656",
+          "N57.2378",
+          "E15.9433"
+        ],
+        [
+          "N57.2378",
+          "E15.9433",
+          "N57.7804",
+          "E15.8812"
+        ],
+        [
+          "N57.7804",
+          "E15.8812",
+          "N57.8631",
+          "E16.0247"
+        ],
+        [
+          "N57.8631",
+          "E16.0247",
+          "N57.8385",
+          "E16.0490"
+        ],
+        [
+          "N57.8385",
+          "E16.0490",
+          "N57.8031",
+          "E16.0747"
+        ],
+        [
+          "N57.8031",
+          "E16.0747",
+          "N57.8763",
+          "E16.2385"
+        ]
+      ]
+    },
+    {
+      "name": "ROX1E",
+      "lines": [
+        [
+          "N58.4792",
+          "E15.9383",
+          "N58.1044",
+          "E15.8984"
+        ],
+        [
+          "N58.1044",
+          "E15.8984",
+          "N58.0794",
+          "E15.8032"
+        ],
+        [
+          "N58.0794",
+          "E15.8032",
+          "N57.9131",
+          "E15.7847"
+        ],
+        [
+          "N57.9131",
+          "E15.7847",
+          "N57.8731",
+          "E15.7547"
+        ],
+        [
+          "N57.8731",
+          "E15.7547",
+          "N57.8731",
+          "E15.8047"
+        ]
+      ]
+    },
+    {
+      "name": "ROX1F",
+      "lines": [
+        [
+          "N58.4792",
+          "E15.9383",
+          "N58.1044",
+          "E15.8984"
+        ],
+        [
+          "N58.1044",
+          "E15.8984",
+          "N58.0873",
+          "E15.9562"
+        ],
+        [
+          "N58.0873",
+          "E15.9562",
+          "N57.9131",
+          "E16.0847"
+        ],
+        [
+          "N57.9131",
+          "E16.0847",
+          "N58.0084",
+          "E16.0953"
+        ],
+        [
+          "N58.0084",
+          "E16.0953",
+          "N58.0245",
+          "E16.2397"
+        ]
+      ]
+    },
+    {
+      "name": "VET1E",
+      "lines": [
+        [
+          "N57.5872",
+          "E14.6436",
+          "N57.6936",
+          "E15.3628"
+        ],
+        [
+          "N57.6936",
+          "E15.3628",
+          "N57.8131",
+          "E15.7847"
+        ],
+        [
+          "N57.8131",
+          "E15.7847",
+          "N57.7731",
+          "E15.8547"
+        ]
+      ]
+    },
+    {
+      "name": "VET2F",
+      "lines": [
+        [
+          "N57.5872",
+          "E14.6436",
+          "N57.7804",
+          "E15.8812"
+        ],
+        [
+          "N57.7804",
+          "E15.8812",
+          "N57.8631",
+          "E16.0247"
+        ],
+        [
+          "N57.8631",
+          "E16.0247",
+          "N57.8385",
+          "E16.0490"
+        ],
+        [
+          "N57.8385",
+          "E16.0490",
+          "N57.8031",
+          "E16.0747"
+        ],
+        [
+          "N57.8031",
+          "E16.0747",
+          "N57.8763",
+          "E16.2385"
+        ]
+      ]
+    },
+    {
+      "name": "ESTER1E",
+      "lines": [
+        [
+          "N57.8231",
+          "E17.3503",
+          "N57.9731",
+          "E15.8547"
+        ],
+        [
+          "N57.9731",
+          "E15.8547",
+          "N58.1044",
+          "E15.8984"
+        ],
+        [
+          "N58.1044",
+          "E15.8984",
+          "N58.0794",
+          "E15.8032"
+        ],
+        [
+          "N58.0794",
+          "E15.8032",
+          "N57.9131",
+          "E15.7847"
+        ],
+        [
+          "N57.9131",
+          "E15.7847",
+          "N57.8731",
+          "E15.7547"
+        ],
+        [
+          "N57.8731",
+          "E15.7547",
+          "N57.8731",
+          "E15.8047"
+        ]
+      ]
+    },
+    {
+      "name": "ESTER4F",
+      "lines": [
+        [
+          "N57.8231",
+          "E17.3503",
+          "N57.9731",
+          "E16.3047"
+        ],
+        [
+          "N57.9731",
+          "E16.3047",
+          "N58.0231",
+          "E16.2047"
+        ],
+        [
+          "N58.0231",
+          "E16.2047",
+          "N58.1044",
+          "E15.8984"
+        ],
+        [
+          "N58.1044",
+          "E15.8984",
+          "N58.0873",
+          "E15.9562"
+        ],
+        [
+          "N58.0873",
+          "E15.9562",
+          "N57.9131",
+          "E16.0847"
+        ],
+        [
+          "N57.9131",
+          "E16.0847",
+          "N58.0084",
+          "E16.0953"
+        ],
+        [
+          "N58.0084",
+          "E16.0953",
+          "N58.0245",
+          "E16.2397"
+        ]
+      ]
+    },
+    {
+      "name": "East/West Sectors",
+      "lines": [
+        [
+          "N58.6364",
+          "E15.9817",
+          "N57.9131",
+          "E15.9347"
+        ],
+        [
+          "N57.9131",
+          "E15.9347",
+          "N57.2406",
+          "E15.4906"
+        ]
+      ]
+    },
+    {
+      "name": "Adjacent Sectors",
+      "lines": [
+        [
+          "N58.5053",
+          "E15.4519",
+          "N59.2000",
+          "E13.5000"
+        ],
+        [
+          "N57.2406",
+          "E15.4906",
+          "N57.0000",
+          "E14.0000"
+        ],
+        [
+          "N57.8089",
+          "E14.9717",
+          "N57.5492",
+          "E15.8383"
+        ],
+        [
+          "N57.5492",
+          "E15.8383",
+          "N57.2394",
+          "E15.8383"
+        ],
+        [
+          "N57.2394",
+          "E15.8383",
+          "N56.5000",
+          "E15.8300"
+        ],
+        [
+          "N57.9606",
+          "E17.4908",
+          "N57.8122",
+          "E16.6053"
+        ],
+        [
+          "N57.8122",
+          "E16.6053",
+          "N57.7406",
+          "E17.2653"
+        ],
+        [
+          "N57.7406",
+          "E17.2653",
+          "N56.5000",
+          "E17.5000"
+        ],
+        [
+          "N58.4689",
+          "E16.4414",
+          "N59.2000",
+          "E17.5000"
+        ],
+        [
+          "N59.2000",
+          "E13.5000",
+          "N59.2000",
+          "E17.5000"
+        ],
+        [
+          "N59.2000",
+          "E13.5000",
+          "N57.0000",
+          "E14.0000"
+        ],
+        [
+          "N57.0000",
+          "E14.0000",
+          "N56.5000",
+          "E15.8300"
+        ],
+        [
+          "N56.5000",
+          "E15.8300",
+          "N56.5000",
+          "E17.5000"
+        ],
+        [
+          "N56.5000",
+          "E17.5000",
+          "N57.7406",
+          "E17.2653"
+        ]
+      ]
+    },
+    {
+      "name": "Restricted Areas",
+      "lines": [
+        [
+          "N57.6200",
+          "E15.8900",
+          "N57.6500",
+          "E16.0300"
+        ],
+        [
+          "N57.6500",
+          "E16.0300",
+          "N57.5300",
+          "E16.1100"
+        ],
+        [
+          "N57.5300",
+          "E16.1100",
+          "N57.6200",
+          "E15.8900"
+        ],
+        [
+          "N57.6300",
+          "E16.2800",
+          "N57.6300",
+          "E16.4600"
+        ],
+        [
+          "N57.6300",
+          "E16.4600",
+          "N57.4900",
+          "E16.4900"
+        ],
+        [
+          "N57.4900",
+          "E16.4900",
+          "N57.3900",
+          "E16.3700"
+        ],
+        [
+          "N57.3900",
+          "E16.3700",
+          "N57.4300",
+          "E16.2400"
+        ],
+        [
+          "N57.4300",
+          "E16.2400",
+          "N57.5600",
+          "E16.2200"
+        ],
+        [
+          "N57.5600",
+          "E16.2200",
+          "N57.6300",
+          "E16.2800"
+        ],
+        [
+          "N57.3500",
+          "E14.9500",
+          "N57.6000",
+          "E14.9500"
+        ],
+        [
+          "N57.6000",
+          "E14.9500",
+          "N57.9000",
+          "E15.5000"
+        ],
+        [
+          "N57.9000",
+          "E15.5000",
+          "N57.5500",
+          "E16.0500"
+        ],
+        [
+          "N57.5500",
+          "E16.0500",
+          "N57.3000",
+          "E15.6500"
+        ],
+        [
+          "N57.3000",
+          "E15.6500",
+          "N57.3500",
+          "E14.9500"
+        ],
+        [
+          "N57.9000",
+          "E16.4500",
+          "N58.3000",
+          "E16.7000"
+        ],
+        [
+          "N58.3000",
+          "E16.7000",
+          "N58.1500",
+          "E17.9000"
+        ],
+        [
+          "N58.1500",
+          "E17.9000",
+          "N57.9000",
+          "E16.4500"
+        ],
+        [
+          "N57.9000",
+          "E16.4500",
+          "N58.0000",
+          "E17.7000"
+        ],
+        [
+          "N58.0000",
+          "E17.7000",
+          "N57.6000",
+          "E17.4500"
+        ],
+        [
+          "N57.6000",
+          "E17.4500",
+          "N57.9000",
+          "E16.4500"
+        ]
+      ]
+    }
+  ],
+  "fix_types": {
+    "ASK": "VOR_DME",
+    "HRN": "VOR_DME",
+    "IDN": "VOR_DME",
+    "MAL": "VOR_DME",
+    "ROX": "VOR_DME",
+    "SKI": "VOR_DME",
+    "STA": "VOR_DME",
+    "TOR": "VOR_DME",
+    "VET": "VOR_DME",
+    "VRM": "VOR_DME",
+    "OE": "NDB",
+    "OW": "NDB"
+  }
+}

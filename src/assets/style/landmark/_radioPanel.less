@@ -1,0 +1,52 @@
+.radioPanel {
+    background-color: @dark-06;
+    border-bottom: 1px solid @dark-gray;
+    padding: @spacing-1x 0;
+    box-sizing: border-box;
+}
+
+.radioPanel-title {
+    font-size: 1.1em;
+    color: @white;
+    padding: 0 @spacing-2x @spacing-1x;
+    text-align: center;
+}
+
+.radioPanel-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.radioPanel-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: @spacing-1x @spacing-2x;
+    cursor: pointer;
+    font-size: 12px;
+    color: @white-05;
+    transition: background-color 0.15s ease, color 0.15s ease;
+
+    &:hover {
+        background-color: @white-01;
+        color: @white;
+    }
+
+    &.mix-radioPanel-item_active {
+        background-color: @blue-medium;
+        color: @white;
+    }
+}
+
+.radioPanel-itemLabel {
+    flex: 1;
+    margin-right: @spacing-2x;
+}
+
+.radioPanel-itemFreq {
+    font-family: Monospace, monospace;
+    font-size: 11px;
+}
