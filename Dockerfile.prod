@@ -1,0 +1,54 @@
+# Production Dockerfile for OpenATC
+# Multi-stage build: compile in build stage, run in minimal stage
+# Build: docker build -f Dockerfile.prod -t openatc:latest .
+# Run: docker run -p 3003:3003 openatc:latest
+
+# Stage 1: Build
+FROM node:11.3.0 AS builder
+
+WORKDIR /app
+
+# Copy package files
+COPY package.json package-lock.json ./
+
+# Install all dependencies (including devDependencies for build)
+RUN npm install
+
+# Copy source code
+COPY . .
+
+# Build production assets
+RUN npm run build
+
+# Stage 2: Runtime (Alpine for smaller image)
+FROM node:11.3.0-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package.json package-lock.json ./
+
+# Install only production dependencies
+RUN npm install --production
+
+# Copy built assets from builder stage
+COPY --from=builder /app/public ./public
+
+# Create empty src directory structure (not needed in prod)
+RUN mkdir -p src/assets/scripts/server
+
+# Copy only the server file (runtime dependency)
+COPY --from=builder /app/src/assets/scripts/server ./src/assets/scripts/server
+
+# Expose port
+EXPOSE 3003
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+  CMD node -e "require('http').get('http://localhost:3003', (r) => {if (r.statusCode !== 200) throw new Error(r.statusCode)})"
+
+# Environment
+ENV NODE_ENV=production
+
+# Start production server
+CMD ["npm", "run", "start"]

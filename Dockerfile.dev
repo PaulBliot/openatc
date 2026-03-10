@@ -1,0 +1,29 @@
+# Development Dockerfile for OpenATC
+# Use for local development with live code reloading
+# Build: docker build -f Dockerfile.dev -t openatc:dev .
+# Run: docker run -p 3003:3003 -v $(pwd)/src:/app/src openatc:dev
+
+FROM node:11.3.0
+
+WORKDIR /app
+
+# Copy package files
+COPY package.json package-lock.json ./
+
+# Install dependencies
+RUN npm install
+
+# Copy application code
+COPY . .
+
+# Build initial assets
+RUN npm run build:dev
+
+# Expose development server port
+EXPOSE 3003
+
+# Environment
+ENV NODE_ENV=development
+
+# Start development server
+CMD ["npm", "run", "start"]

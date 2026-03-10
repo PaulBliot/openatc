@@ -1,0 +1,40 @@
+# Git
+.git
+.gitignore
+.github/workflows
+
+# Node
+node_modules
+npm-debug.log
+package-lock.json
+
+# Build outputs
+dist-desktop
+build/
+out/
+
+# Documentation
+documentation/reports
+*.md
+LICENSE.md
+
+# OS
+.DS_Store
+.env.local
+.env.*.local
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output
+
+# Logs
+logs/
+*.log
